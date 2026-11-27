@@ -1,1 +1,2 @@
-## Második szintű bekezdés﻿# -Feladat_20261127
+# Kollaborátort adok majd a Repo-hoz!
+## Második szintű bekezdés
